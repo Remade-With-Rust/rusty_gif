@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.4](https://github.com/Remade-With-Rust/rusty_gif/compare/v0.1.3...v0.1.4) - 2026-12-05
+
+### Other
+
+- 2,190 active installs
+- 2,174 active installs
+- 2,041 active installs
+
 ## [0.1.3](https://github.com/Remade-With-Rust/rusty_gif/compare/v0.1.2...v0.1.3) - 2026-11-23
 
 ### Other
